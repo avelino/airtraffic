@@ -16,9 +16,9 @@
   },
   "devDependencies": {
     "esbuild": "^0.28.2",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
-    "web-ext": "^10.9.0",
+    "web-ext": "^10.10.0",
     "webextension-polyfill": "^0.12.0"
   },
   "overrides": {
